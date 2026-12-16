@@ -27,11 +27,11 @@
   "license": "GPL-3.0",
   "dependencies": {
     "bluebird": "^3.5.2",
-    "lodash": "^4.17.11",
-    "moment": "^2.22.2",
+    "lodash": "4.18.1",
+    "moment": "2.31.0",
     "telnet-client": "VPNht/node-telnet-client"
   },
   "devDependencies": {
-    "minimist": "^1.2.0"
+    "minimist": "1.2.8"
   }
 }
